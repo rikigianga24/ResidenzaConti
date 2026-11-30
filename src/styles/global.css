@@ -343,12 +343,6 @@ img { max-width: 100%; height: auto; display: block; }
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { margin: 0 0 18px; }
 
-/* prezzi */
-.tabella-box { overflow-x: auto; margin-top: 20px; }
-.tabella { border-collapse: collapse; width: 100%; min-width: 480px; background: var(--sup); }
-.tabella th, .tabella td { text-align: left; padding: 14px 16px; border-bottom: 1px solid var(--linea); }
-.tabella th { font-size: .875rem; font-weight: 600; color: var(--muted); }
-
 /* calendario disponibilità */
 .cal { margin-top: 24px; }
 .cal-nav { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }

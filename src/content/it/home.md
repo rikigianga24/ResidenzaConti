@@ -17,7 +17,7 @@ valle:
   testo: Qui si viene per stare tranquilli, con la natura intorno, le passeggiate e il tempo per rilassarsi. Una valle poco conosciuta, vicino a Castiglion Fiorentino.
   motto: Valle di Chio… valle di Dio.
   punti:
-    - { titolo: Natura, testo: Ulivi, prati e colline tutto intorno. }
+    - { titolo: Natura, testo: "Ulivi, prati e colline tutto intorno. Il silenzio è quello della campagna: al mattino si sente solo la natura e la sera, con un po' di fortuna, si vedono lepri e caprioli." }
     - { titolo: Passeggiate, testo: "A piedi, dal viale di cipressi nella valle." }
     - { titolo: Rilassamento, testo: "Il giardino, l'amaca, la piscina." }
 casa:

@@ -89,7 +89,7 @@ Motto: *"Valle di Chio… valle di Dio"*. Non è la prima frase del sito: sta in
 | **Galleria** | Foto divise per area (casa, giardino, piscina, dintorni, stagioni) |
 | **La nostra storia** | Castello di caccia, viale di cipressi, cappella, famiglia Conti |
 | **Dintorni** | Cosa fare: borghi, vino, cibo, passeggiate, eventi, con distanze e tempi in auto `[DA FORNIRE / da verificare]` |
-| **Disponibilità e prezzi** | Calendario sincronizzato con Booking, tabella dei prezzi per stagione, CTA WhatsApp |
+| **Disponibilità** | Calendario sincronizzato con Booking, CTA WhatsApp (nessuna tabella prezzi: si concordano via WhatsApp) |
 | **Recensioni** | Recensioni vere di Booking, con il punteggio e il link alla pagina Booking |
 | **Come arrivare** | Mappa, indicazioni da aeroporti (Firenze, Pisa, Perugia, Roma) e stazione, ultimo tratto di strada sterrata se c'è `[DA FORNIRE]` |
 | **FAQ** | Check-in, animali, aria condizionata, piscina (stagione e orari), parcheggio, spesa vicina, culle/lettini, tassa di soggiorno |
@@ -127,9 +127,7 @@ Nel footer, su tutte le pagine: CIN, CIR, indirizzo, contatti e link alle inform
 - Il calendario mostra "occupato / libero" ed è **indicativo**: la conferma arriva sempre via WhatsApp
 
 ### Prezzi
-- L'iCal di Booking **non contiene i prezzi**, quindi si usa una tabella manuale per stagione in un file JSON (`src/content/prezzi.json`)
-- Prezzi "a partire da", con soggiorno minimo per stagione e nota *"Contattaci per il prezzo esatto"*
-- Prezzi per stagione: `[DA FORNIRE]`
+- Il sito **non pubblica prezzi** (decisione del proprietario): si concordano via WhatsApp. L'iCal di Booking non li contiene comunque
 
 ### Recensioni
 - Booking non offre un'API pubblica delle recensioni per le piccole strutture, quindi le recensioni stanno in un file JSON curato a mano (`src/content/recensioni.json`)
@@ -230,7 +228,6 @@ residenzaconti/
 ├─ src/
 │  ├─ content/
 │  │  ├─ it/ en/ de/ fr/      # testi delle pagine in Markdown
-│  │  ├─ prezzi.json
 │  │  ├─ recensioni.json
 │  │  └─ dintorni.json
 │  ├─ components/
@@ -266,7 +263,7 @@ residenzaconti/
 1. **Contenuti:** completare i `[DA FORNIRE]`, raccogliere foto e recensioni, scrivere i testi in IT
 2. **Design:** ✅ prototipo della home con Claude Design; palette (cipresso, crema, legno, oro) e font (Fraunces, Parisienne) scelti il 24/11/2026
 3. **Sviluppo:** setup Astro + i18n, pagine, componenti, animazioni
-4. **Integrazioni:** job iCal, prezzi, recensioni, mappa
+4. **Integrazioni:** calendario iCal (Pages Function), recensioni, mappa
 5. **Traduzioni:** EN, DE, FR
 6. **Legale e SEO:** informative, CIN/CIR, schema.org, sitemap
 7. **Messa online:** Cloudflare Pages, DNS da IONOS, header, redirect 301 dal vecchio sito

@@ -17,7 +17,7 @@ valle:
   testo: "Hierher kommt man, um zur Ruhe zu kommen: mit der Natur ringsum, Spaziergängen und Zeit zum Entspannen. Ein wenig bekanntes Tal bei Castiglion Fiorentino."
   motto: "Valle di Chio… valle di Dio. (Tal von Chio… Tal Gottes.)"
   punti:
-    - { titolo: Natur, testo: Olivenbäume, Wiesen und Hügel ringsum. }
+    - { titolo: Natur, testo: "Olivenbäume, Wiesen und Hügel ringsum. Die Stille ist die des Landes: Morgens hört man nur die Natur, und abends sieht man mit etwas Glück Hasen und Rehe." }
     - { titolo: Spaziergänge, testo: "Zu Fuß, von der Zypressenallee ins Tal." }
     - { titolo: Entspannung, testo: "Der Garten, die Hängematte, der Pool." }
 casa:
