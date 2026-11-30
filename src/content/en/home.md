@@ -17,7 +17,7 @@ valle:
   testo: You come here to slow down, with nature all around, walks and time to relax. A little-known valley near Castiglion Fiorentino.
   motto: "Valle di Chio… valle di Dio. (Valley of Chio… valley of God.)"
   punti:
-    - { titolo: Nature, testo: Olive trees, meadows and hills all around. }
+    - { titolo: Nature, testo: "Olive trees, meadows and hills all around. The quiet is that of the countryside: in the morning you hear only nature and, in the evening, with a little luck, you may spot hares and roe deer." }
     - { titolo: Walks, testo: "On foot, from the cypress avenue into the valley." }
     - { titolo: Relaxing, testo: "The garden, the hammock, the pool." }
 casa:

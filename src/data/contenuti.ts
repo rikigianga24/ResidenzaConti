@@ -1,7 +1,6 @@
 // Tipi e accesso ai dati JSON curati a mano (src/content/*.json).
 import type { Lingua } from '../i18n/lingue';
 import dintorniJson from '../content/dintorni.json';
-import prezziJson from '../content/prezzi.json';
 import recensioniJson from '../content/recensioni.json';
 
 type Tradotto = Record<Lingua, string>;
@@ -108,25 +107,17 @@ export function linkMappa(mappa: string): string {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(mappa)}`;
 }
 
-export interface Stagione {
-  id: string;
-  nome: Tradotto;
-  /** intervalli 'MM-GG' inclusi */
-  periodi: { dal: string; al: string }[];
-  prezzoDa: number | null;
-  notteMinime: number | null;
-}
-
 export interface Recensione {
   nome: string;
   paese: string;
+  /** codice ISO minuscolo: deve avere un file in src/assets/bandiere/ */
+  iso: 'it' | 'de' | 'cz';
   data: string; // AAAA-MM
   punteggio: number;
   testo: string;
   lingua: Lingua | 'altro';
 }
 
-export const prezzi = prezziJson as { valuta: string; stagioni: Stagione[] };
 export const recensioni = recensioniJson as {
   punteggioMedio: number | null;
   numeroRecensioni: number | null;

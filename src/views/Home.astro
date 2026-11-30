@@ -14,6 +14,9 @@ import { useT } from '../i18n/ui';
 import { struttura } from '../data/struttura';
 import { esisteFoto } from '../data/foto';
 import { itinerari, recensioni, recensioniPerLingua } from '../data/contenuti';
+import bandIt from '../assets/bandiere/it.svg';
+import bandDe from '../assets/bandiere/de.svg';
+import bandCz from '../assets/bandiere/cz.svg';
 
 interface Props { lang: Lingua; voce: CollectionEntry<'pagine'> }
 const { lang, voce } = Astro.props;
@@ -35,6 +38,8 @@ const fotoStanze = ['casa/07-soggiorno-cucina', 'casa/09-camera-1', null, 'casa/
 const rapportiStanze = ['r-4-5', 'r-4-3', 'r-4-3', 'r-4-3', 'r-16-9'];
 const rapportiValle = ['r-4-5', 'r-1-1', 'r-3-4'];
 const recInEvidenza = recensioniPerLingua(lang)[0];
+// Bandiere come SVG e non emoji: Windows non disegna le emoji-bandiera
+const bandiere = { it: bandIt, de: bandDe, cz: bandCz };
 ---
 <Base lang={lang} pagina="home" seoTitolo={d.seoTitolo} descrizione={d.descrizione} fotoOg={fotoHero} schema>
   <section class="hero">
@@ -178,7 +183,7 @@ const recInEvidenza = recensioniPerLingua(lang)[0];
         {recInEvidenza ? (
           <>
             <blockquote lang={recInEvidenza.lingua !== 'altro' ? recInEvidenza.lingua : undefined}>“{recInEvidenza.testo}”</blockquote>
-            <p class="muted">{recInEvidenza.nome}, {recInEvidenza.paese}, {recInEvidenza.data}</p>
+            <p class="muted"><img class="bandiera" src={bandiere[recInEvidenza.iso].src} width="20" height="14" alt="" /> {recInEvidenza.nome}, {recInEvidenza.paese}, {recInEvidenza.data}</p>
           </>
         ) : (
           <p>{t('rec.nessuna')}</p>
