@@ -7,6 +7,7 @@
     {
       "nome": "Karin",
       "paese": "Germania",
+      "iso": "de",
       "data": "2026-09",
       "punteggio": 9,
       "testo": "sehr schöne Lage in der Toskana, herzliche Familie, stimmiges Landleben, super italienisches Essen! Wunderschöne Lage inmitten von Weinbergen und Olivenhainen, eher ländlich und abseits der Touristenorte, sehr herzliche Gastgeberin. Beim nächsten mal würde ich lieber im Frühjahr fahren, wir hatten meist 36 bis 38° (im August). Seitens der Gastgeber war aber alles wunderbar!",
@@ -15,6 +16,7 @@
     {
       "nome": "Orsolya",
       "paese": "Germania",
+      "iso": "de",
       "data": "2026-08",
       "punteggio": 10,
       "testo": "Ideális hely elbújni a világ elől. Mi pont ilyen helyet kerestünk és életünk legpihentetőbb nyaralását töltöttük itt. A \"helységben\" 3-4 ház van, de mindegyiknek külön területe van, úgyhogy egyéb vendégekkel egyszer sem találkoztunk. Az egész csodaszép és rendezett birtok a miénk volt saját medencével. Jó minőségű nyugágyak - több is mint kell. A házigazdák nagyon cukik. Riccardo beszél angolul is, Laura pedig figyelmesen gondoskodik arról, hogy minden hibátlan legyen. Érkezéskor csemegekosár és hűtött dinnye fogadott minket az apartmanban. És nagyra értékeltem a 40 fokban, hogy rengeteg jégkocka is volt bekészítve a mélyhűtőbe. A kertben volt mindenféle friss fűszernövény és Laura többször is meglepett minket egy-egy kosár friss zöldséggel a kertből. A ház a legnagyobb hőségben is relativ hüvös maradt. Minden helységben volt egy-egy ventillátor - kellemesen halk ventillátorok. A képekből nem derült ki, de tévé is van. Mi imádtuk a \"barlangfürdőt\" Meg nagyon praktikus (és hüvös) volt a széles folyosó, ahol kényelmesen elfér egy jógaszőnyeg, vagy gyerekeknek ideális játszóhely. Szuper csendes hely. Semmit nem hallani a természeten kívül. Nekünk minden tetszett. Mi pont ezt kerestük és örültünk, hogy rátaláltunk.",
@@ -23,6 +25,7 @@
     {
       "nome": "Antje",
       "paese": "Germania",
+      "iso": "de",
       "data": "2025-06",
       "punteggio": 10,
       "testo": "Super charming location away from mass tourism - ideal to retreat from stressful daily live and a great home base for tours to explore beautiful Tuscany! The apartment is equipped with everything zou need and stays perfectly cool even on super hot summer days.",
@@ -31,6 +34,7 @@
     {
       "nome": "Lorenzo",
       "paese": "Italia",
+      "iso": "it",
       "data": "2025-08",
       "punteggio": 10,
       "testo": "Relax e tranquillità assoluta! Ottima struttura situata in una posizione molto tranquilla, piscina ad uso privato molto carina e tanto verde attorno! Ogni sera safari quasi garantito con avvistamenti di lepri e caprioli. Bellissimo!!",
@@ -39,6 +43,7 @@
     {
       "nome": "Dominika",
       "paese": "Repubblica Ceca",
+      "iso": "cz",
       "data": "2024-08",
       "punteggio": 10,
       "testo": "This accommodation was so perfect and owner was so friendly and helpful",
@@ -47,6 +52,7 @@
     {
       "nome": "Eddy",
       "paese": "Italia",
+      "iso": "it",
       "data": "2024-08",
       "punteggio": 10,
       "testo": "Appartamento e contesto veramente molto bello, posizione comoda a qualsiasi servizio e anche per visitare Borghi limitrofi. La proprietaria Laura molto disponibile e gentile per qualsiasi richiesta.",

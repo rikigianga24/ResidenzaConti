@@ -120,6 +120,8 @@ export interface Stagione {
 export interface Recensione {
   nome: string;
   paese: string;
+  /** codice ISO minuscolo: deve avere un file in src/assets/bandiere/ */
+  iso: 'it' | 'de' | 'cz';
   data: string; // AAAA-MM
   punteggio: number;
   testo: string;

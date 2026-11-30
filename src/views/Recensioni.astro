@@ -8,6 +8,13 @@ import { useT } from '../i18n/ui';
 import { struttura } from '../data/struttura';
 import { recensioni, recensioniPerLingua } from '../data/contenuti';
 
+import it from '../assets/bandiere/it.svg';
+import de from '../assets/bandiere/de.svg';
+import cz from '../assets/bandiere/cz.svg';
+
+// Bandiere come SVG e non emoji: Windows non disegna le emoji-bandiera (mostra le lettere)
+const bandiere = { it, de, cz };
+
 interface Props { lang: Lingua; voce: CollectionEntry<'pagine'> }
 const { lang, voce } = Astro.props;
 const d = voce.data;
@@ -38,7 +45,10 @@ const meseAnno = (aaaamm: string) => {
           {lista.map((r) => (
             <li>
               <blockquote lang={r.lingua !== 'altro' ? r.lingua : undefined}>“{r.testo}”</blockquote>
-              <p>{r.nome}, {r.paese}, {meseAnno(r.data)} · {r.punteggio}/10</p>
+              <p>
+                <img class="bandiera" src={bandiere[r.iso].src} width="20" height="14" alt="" />
+                {r.nome}, {r.paese}, {meseAnno(r.data)} · {r.punteggio}/10
+              </p>
               {r.lingua !== lang && r.lingua !== 'altro' && <p>{t('rec.lingua')} {NOMI_LINGUE[r.lingua]}</p>}
             </li>
           ))}
